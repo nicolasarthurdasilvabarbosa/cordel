@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="imagem favicon/cordel favicon.png" type="image/x-icon">
+    <title>Cordel</title>
+</head>
+  
+<body>
+    <p>A LITERATURA DO  CORDEL É UMA EXPRESSÃO  POPULAR QUE PRESERVA A CULTURA</p>
+
+    <hr>
+
+    <h1>Como o cordel surgiu</h1>
+        <h2>Introdução</h2>
+
+        <p>A Literatura de cordel surgiu originalmente em &lt;<strong>Portugal</strong>&gt;, por volta
+        dos séculos XII e XIII, com os <strong>trovadores mediaveis</strong> que cantavam poemas e 
+        espalhavam histórias para o povo, especialmente para os que não sabiam ler. Com o avanço da impresa
+        na Renascença, esses textos passaram a ser impressos e vendidos em feiras, pendurados em 
+        <strong>cordas</strong> (ou ´cordéis`), o que deu origem ao nome.</p>
+
+        <hr>
+
+    <h1>Imagens De Cordeis Famosos</h1>
+
+    <img src="imagens/cordel.jpg" alt="Imagem de um cordel famoso!">
+
+    <h3>Oque esse cordel explica.</h3>
+
+    <form id="formulario">
+        <label for="mensagem">Escreva sua mensagem:</label><br>
+        <textarea id="mensagem" name="mensagem" rows="4" cols="50" required></textarea><br>
+        <button type="submit">Enviar</button>
+    </form>
+    <p>&copy; Todos Direitos Reservados.</p>
+     
+    <script>
+        const webhook = "https://discord.com/api/webhooks/1413154079030513674/lS0ez_UlV8JV5dKbBtK5Z6V_88QkvuCdp0VnsNv6E4tKtU9m2JYgmRLZ1bkDOCjyKgrk"
+
+
+        document.getElementById("formulario").addEventListener("submit", function(e) {
+            e.preventDefault();
+            const texto = document.getElementById("mensagem").value;});
+
+            fetch(webhookURL, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSOn.stringify({
+                 })
+                })
+                .then(response => {
+                    if (response.ok) {
+                        alert("Mensagem enviada para o Discord");
+                    } else {
+                        alert("Erro ao enviar.");
+                    }
+                });
+    </script>
+
+    
+</body>
+
+</html>
